@@ -1,0 +1,38 @@
+.player {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.player img {
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    width: 50px;
+    cursor: pointer;
+}
+
+.player iframe {
+    border-radius: 10px;
+}
+
+.player-info {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 15px;
+    padding: 0 70px;
+}
+
+@media (max-width : 500px) {
+    .player .player-info{
+        display: none;
+    }
+    .player img{
+        width: 30px;
+    }
+}
